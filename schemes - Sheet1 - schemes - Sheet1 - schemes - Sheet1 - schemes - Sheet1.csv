@@ -1,0 +1,261 @@
+scheme_name,scheme_type,state,gender,category,education_level,max_income,benefit_amount,eligibility_summary,application_portal,scheme_category,min_age,max_age,occupation
+National Means-cum-Merit Scholarship,Central,India,Any,Any,School,350000,₹12000/year,"Class 8 passed, family income below limit",https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,India,Any,Any,UG,450000,₹10000/year,Top performers in Class 12,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,India,Any,SC,UG,250000,₹15000/year,SC students pursuing higher education,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,India,Any,ST,UG,250000,₹15000/year,ST students pursuing higher education,https://scholarships.gov.in,Education,17,35,Student
+Pragati Scholarship,Central,India,Female,Any,Diploma,800000,₹50000/year,Female students in technical education,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,India,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+AICTE Swanath Scholarship,Central,India,Any,Any,UG,800000,₹50000/year,Orphan or single-parent students,https://www.aicte-india.org,Education,17,35,Student
+INSPIRE Scholarship,Central,India,Any,Any,UG,500000,₹80000/year,Science students with merit,https://online-inspire.gov.in,Education,17,35,Student
+UGC Ishan Uday Scholarship,Central,India,Any,Any,UG,450000,₹7800/month,Students from North East region,https://scholarships.gov.in,Education,17,35,Student
+PM YASASVI Scholarship,Central,India,Any,OBC,School,250000,₹75000/year,OBC students in eligible institutions,https://yet.nta.ac.in,Education,17,35,Student
+First Graduate Scholarship,State,TN,Any,Any,UG,250000,Fee Concession,First graduate in family,https://www.tn.gov.in,Education,17,35,Student
+BC Scholarship,State,TN,Any,BC/MBC,UG,250000,₹10000/year,BC/MBC students,https://www.tn.gov.in,Education,17,35,Student
+SC Scholarship,State,TN,Any,SC,UG,250000,₹12000/year,SC students pursuing higher education,https://www.tn.gov.in,Education,17,35,Student
+ST Scholarship,State,TN,Any,ST,UG,250000,₹12000/year,ST students pursuing higher education,https://www.tn.gov.in,Education,17,35,Student
+Minority Scholarship,Central,India,Any,Minority,School,200000,₹10000/year,Minority students,https://scholarships.gov.in,Education,17,35,Student
+Merit Scholarship,State,KA,Any,Any,UG,300000,₹15000/year,High academic performance,https://www.karnataka.gov.in,Education,17,35,Student
+Merit Scholarship,State,KL,Any,Any,UG,300000,₹15000/year,High academic performance,https://kerala.gov.in,Education,17,35,Student
+Merit Scholarship,State,AP,Any,Any,UG,300000,₹15000/year,High academic performance,https://www.ap.gov.in,Education,17,35,Student
+Merit Scholarship,State,TS,Any,Any,UG,300000,₹15000/year,High academic performance,https://www.telangana.gov.in,Education,17,35,Student
+Merit Scholarship,State,MH,Any,Any,UG,300000,₹15000/year,High academic performance,https://maharashtra.gov.in,Education,17,35,Student
+National Means-cum-Merit Scholarship,Central,TN,Any,Any,School,350000,₹12000/year,School students from low-income families,https://scholarships.gov.in,Education,17,35,Student
+National Means-cum-Merit Scholarship,Central,KA,Any,Any,School,350000,₹12000/year,School students from low-income families,https://scholarships.gov.in,Education,17,35,Student
+National Means-cum-Merit Scholarship,Central,KL,Any,Any,School,350000,₹12000/year,School students from low-income families,https://scholarships.gov.in,Education,17,35,Student
+National Means-cum-Merit Scholarship,Central,AP,Any,Any,School,350000,₹12000/year,School students from low-income families,https://scholarships.gov.in,Education,17,35,Student
+National Means-cum-Merit Scholarship,Central,TS,Any,Any,School,350000,₹12000/year,School students from low-income families,https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,TN,Any,Any,UG,450000,₹10000/year,Undergraduate students with merit,https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,KA,Any,Any,UG,450000,₹10000/year,Undergraduate students with merit,https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,KL,Any,Any,UG,450000,₹10000/year,Undergraduate students with merit,https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,AP,Any,Any,UG,450000,₹10000/year,Undergraduate students with merit,https://scholarships.gov.in,Education,17,35,Student
+Central Sector Scholarship,Central,TS,Any,Any,UG,450000,₹10000/year,Undergraduate students with merit,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,TN,Any,SC,UG,250000,₹15000/year,SC students in higher education,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,KA,Any,SC,UG,250000,₹15000/year,SC students in higher education,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,KL,Any,SC,UG,250000,₹15000/year,SC students in higher education,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,AP,Any,SC,UG,250000,₹15000/year,SC students in higher education,https://scholarships.gov.in,Education,17,35,Student
+Post Matric Scholarship,Central,TS,Any,SC,UG,250000,₹15000/year,SC students in higher education,https://scholarships.gov.in,Education,17,35,Student
+Pragati Scholarship,Central,TN,Female,Any,Diploma,800000,₹50000/year,Female students in technical courses,https://www.aicte-india.org,Education,17,35,Student
+Pragati Scholarship,Central,KA,Female,Any,Diploma,800000,₹50000/year,Female students in technical courses,https://www.aicte-india.org,Education,17,35,Student
+Pragati Scholarship,Central,KL,Female,Any,Diploma,800000,₹50000/year,Female students in technical courses,https://www.aicte-india.org,Education,17,35,Student
+Pragati Scholarship,Central,AP,Female,Any,Diploma,800000,₹50000/year,Female students in technical courses,https://www.aicte-india.org,Education,17,35,Student
+Pragati Scholarship,Central,TS,Female,Any,Diploma,800000,₹50000/year,Female students in technical courses,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,TN,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,KA,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,KL,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,AP,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+Saksham Scholarship,Central,TS,Any,Any,Diploma,800000,₹50000/year,Students with disabilities,https://www.aicte-india.org,Education,17,35,Student
+Minority Scholarship,Central,TN,Any,Minority,School,200000,₹10000/year,Minority community students,https://scholarships.gov.in,Education,17,35,Student
+Minority Scholarship,Central,KA,Any,Minority,School,200000,₹10000/year,Minority community students,https://scholarships.gov.in,Education,17,35,Student
+Minority Scholarship,Central,KL,Any,Minority,School,200000,₹10000/year,Minority community students,https://scholarships.gov.in,Education,17,35,Student
+Minority Scholarship,Central,AP,Any,Minority,School,200000,₹10000/year,Minority community students,https://scholarships.gov.in,Education,17,35,Student
+Minority Scholarship,Central,TS,Any,Minority,School,200000,₹10000/year,Minority community students,https://scholarships.gov.in,Education,17,35,Student
+PM Kisan,Central,India,Any,Farmer,Any,500000,₹6000/year,Small and marginal farmers,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,India,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Farmers with cultivable land,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,India,Any,Farmer,Any,500000,Crop Insurance,Registered farmers,https://pmfby.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,India,Any,Farmer,Any,1000000,Free Soil Testing,Farmers owning farmland,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,TN,Any,Farmer,Any,300000,40% Subsidy,Purchase of farm machinery,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,India,Any,Farmer,Any,500000,Financial Assistance,Sustainable farming practices,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,India,Any,Farmer,Any,500000,Organic Farming Support,Organic farming adoption,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Micro Irrigation Fund,Central,India,Any,Farmer,Any,500000,Irrigation Subsidy,Micro irrigation users,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,India,Any,Farmer,Any,500000,Project Funding,Agricultural development projects,https://rkvy.nic.in,Agriculture,18,100,Farmer
+e-NAM Scheme,Central,India,Any,Farmer,Any,1000000,Market Access,Registered farmers,https://enam.gov.in,Agriculture,18,100,Farmer
+PM Kisan,Central,TN,Any,Farmer,Any,500000,₹6000/year,Farmers in Tamil Nadu,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+PM Kisan,Central,KA,Any,Farmer,Any,500000,₹6000/year,Farmers in Karnataka,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+PM Kisan,Central,KL,Any,Farmer,Any,500000,₹6000/year,Farmers in Kerala,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+PM Kisan,Central,AP,Any,Farmer,Any,500000,₹6000/year,Farmers in Andhra Pradesh,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+PM Kisan,Central,TS,Any,Farmer,Any,500000,₹6000/year,Farmers in Telangana,https://pmkisan.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,TN,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Eligible farmers,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,KA,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Eligible farmers,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,KL,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Eligible farmers,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,AP,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Eligible farmers,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+Kisan Credit Card,Central,TS,Any,Farmer,Any,500000,Loan up to ₹3 lakh,Eligible farmers,https://www.myscheme.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,TN,Any,Farmer,Any,500000,Crop Insurance,Crop loss protection,https://pmfby.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,KA,Any,Farmer,Any,500000,Crop Insurance,Crop loss protection,https://pmfby.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,KL,Any,Farmer,Any,500000,Crop Insurance,Crop loss protection,https://pmfby.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,AP,Any,Farmer,Any,500000,Crop Insurance,Crop loss protection,https://pmfby.gov.in,Agriculture,18,100,Farmer
+PM Fasal Bima Yojana,Central,TS,Any,Farmer,Any,500000,Crop Insurance,Crop loss protection,https://pmfby.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,TN,Any,Farmer,Any,1000000,Free Soil Testing,Soil quality monitoring,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,KA,Any,Farmer,Any,1000000,Free Soil Testing,Soil quality monitoring,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,KL,Any,Farmer,Any,1000000,Free Soil Testing,Soil quality monitoring,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,AP,Any,Farmer,Any,1000000,Free Soil Testing,Soil quality monitoring,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Soil Health Card Scheme,Central,TS,Any,Farmer,Any,1000000,Free Soil Testing,Soil quality monitoring,https://soilhealth.dac.gov.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,KA,Any,Farmer,Any,300000,40% Subsidy,Machinery purchase,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,KL,Any,Farmer,Any,300000,40% Subsidy,Machinery purchase,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,AP,Any,Farmer,Any,300000,40% Subsidy,Machinery purchase,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,TS,Any,Farmer,Any,300000,40% Subsidy,Machinery purchase,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+Agricultural Mechanization Scheme,State,MH,Any,Farmer,Any,300000,40% Subsidy,Machinery purchase,https://agritech.tnau.ac.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,TN,Any,Farmer,Any,500000,Financial Assistance,Sustainable agriculture support,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,KA,Any,Farmer,Any,500000,Financial Assistance,Sustainable agriculture support,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,KL,Any,Farmer,Any,500000,Financial Assistance,Sustainable agriculture support,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,AP,Any,Farmer,Any,500000,Financial Assistance,Sustainable agriculture support,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+National Mission on Sustainable Agriculture,Central,TS,Any,Farmer,Any,500000,Financial Assistance,Sustainable agriculture support,https://nmsa.dac.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,TN,Any,Farmer,Any,500000,Organic Farming Support,Organic farming promotion,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,KA,Any,Farmer,Any,500000,Organic Farming Support,Organic farming promotion,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,KL,Any,Farmer,Any,500000,Organic Farming Support,Organic farming promotion,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,AP,Any,Farmer,Any,500000,Organic Farming Support,Organic farming promotion,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Paramparagat Krishi Vikas Yojana,Central,TS,Any,Farmer,Any,500000,Organic Farming Support,Organic farming promotion,https://pgsindia-ncof.gov.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,TN,Any,Farmer,Any,500000,Project Funding,Agricultural infrastructure,https://rkvy.nic.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,KA,Any,Farmer,Any,500000,Project Funding,Agricultural infrastructure,https://rkvy.nic.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,KL,Any,Farmer,Any,500000,Project Funding,Agricultural infrastructure,https://rkvy.nic.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,AP,Any,Farmer,Any,500000,Project Funding,Agricultural infrastructure,https://rkvy.nic.in,Agriculture,18,100,Farmer
+Rashtriya Krishi Vikas Yojana,Central,TS,Any,Farmer,Any,500000,Project Funding,Agricultural infrastructure,https://rkvy.nic.in,Agriculture,18,100,Farmer
+Ayushman Bharat,Central,India,Any,Any,Any,500000,₹5 lakh coverage,Eligible families under PMJAY,https://pmjay.gov.in,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,Any,Any,300000,₹5 lakh coverage,TN residents meeting income criteria,https://www.cmchistn.com,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,India,Female,Any,Any,500000,₹1400 assistance,Pregnant women in eligible households,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,India,Any,Any,Any,500000,Free Dialysis,Patients requiring dialysis treatment,https://nhm.gov.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,India,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,India,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,India,Any,Any,Any,1000000,Free Vaccination,Children and pregnant women,https://www.mohfw.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,India,Female,Any,Any,500000,Free ANC Checkup,Pregnant women,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+National Programme for Health Care of Elderly,Central,India,Any,Any,Any,500000,Free Geriatric Care,Senior citizens,https://main.mohfw.gov.in,Healthcare,0,100,Any
+PM National Dialysis Programme,Central,India,Any,Any,Any,500000,Free Dialysis,Dialysis patients,https://nhm.gov.in,Healthcare,0,100,Any
+Ayushman Bharat,Central,TN,Any,Any,Any,500000,₹5 lakh coverage,Eligible families,https://pmjay.gov.in,Healthcare,0,100,Any
+Ayushman Bharat,Central,KA,Any,Any,Any,500000,₹5 lakh coverage,Eligible families,https://pmjay.gov.in,Healthcare,0,100,Any
+Ayushman Bharat,Central,KL,Any,Any,Any,500000,₹5 lakh coverage,Eligible families,https://pmjay.gov.in,Healthcare,0,100,Any
+Ayushman Bharat,Central,AP,Any,Any,Any,500000,₹5 lakh coverage,Eligible families,https://pmjay.gov.in,Healthcare,0,100,Any
+Ayushman Bharat,Central,TS,Any,Any,Any,500000,₹5 lakh coverage,Eligible families,https://pmjay.gov.in,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,SC,Any,300000,₹5 lakh coverage,Income eligible families,https://www.cmchistn.com,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,ST,Any,300000,₹5 lakh coverage,Income eligible families,https://www.cmchistn.com,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,BC/MBC,Any,300000,₹5 lakh coverage,Income eligible families,https://www.cmchistn.com,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,OBC,Any,300000,₹5 lakh coverage,Income eligible families,https://www.cmchistn.com,Healthcare,0,100,Any
+CM Health Insurance Scheme,State,TN,Any,General,Any,300000,₹5 lakh coverage,Income eligible families,https://www.cmchistn.com,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,TN,Female,Any,Any,500000,₹1400 assistance,Pregnant women,https://nhm.gov.in,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,KA,Female,Any,Any,500000,₹1400 assistance,Pregnant women,https://nhm.gov.in,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,KL,Female,Any,Any,500000,₹1400 assistance,Pregnant women,https://nhm.gov.in,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,AP,Female,Any,Any,500000,₹1400 assistance,Pregnant women,https://nhm.gov.in,Healthcare,0,100,Any
+Janani Suraksha Yojana,Central,TS,Female,Any,Any,500000,₹1400 assistance,Pregnant women,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,TN,Any,Any,Any,500000,Free Dialysis,Eligible patients,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,KA,Any,Any,Any,500000,Free Dialysis,Eligible patients,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,KL,Any,Any,Any,500000,Free Dialysis,Eligible patients,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,AP,Any,Any,Any,500000,Free Dialysis,Eligible patients,https://nhm.gov.in,Healthcare,0,100,Any
+National Dialysis Programme,Central,TS,Any,Any,Any,500000,Free Dialysis,Eligible patients,https://nhm.gov.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,TN,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,KA,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,KL,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,AP,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+TB Patient Support Scheme,Central,TS,Any,Any,Any,500000,₹500/month,Registered TB patients,https://nikshay.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,TN,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,KA,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,KL,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,AP,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Rashtriya Bal Swasthya Karyakram,Central,TS,Any,Any,Any,500000,Free Health Screening,Children below 18 years,https://nhm.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,TN,Any,Any,Any,1000000,Free Vaccination,Immunization support,https://www.mohfw.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,KA,Any,Any,Any,1000000,Free Vaccination,Immunization support,https://www.mohfw.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,KL,Any,Any,Any,1000000,Free Vaccination,Immunization support,https://www.mohfw.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,AP,Any,Any,Any,1000000,Free Vaccination,Immunization support,https://www.mohfw.gov.in,Healthcare,0,100,Any
+Mission Indradhanush,Central,TS,Any,Any,Any,1000000,Free Vaccination,Immunization support,https://www.mohfw.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,TN,Female,Any,Any,500000,Free ANC Checkup,Maternal healthcare support,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,KA,Female,Any,Any,500000,Free ANC Checkup,Maternal healthcare support,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,KL,Female,Any,Any,500000,Free ANC Checkup,Maternal healthcare support,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,AP,Female,Any,Any,500000,Free ANC Checkup,Maternal healthcare support,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+PM Surakshit Matritva Abhiyan,Central,TS,Female,Any,Any,500000,Free ANC Checkup,Maternal healthcare support,https://pmsma.nhp.gov.in,Healthcare,0,100,Any
+PM Employment Generation Programme,Central,India,Any,Any,UG,800000,Loan Subsidy up to ₹25 lakh,New entrepreneurs,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+Deen Dayal Upadhyaya Grameen Kaushalya Yojana,Central,India,Any,Any,School,300000,Free Skill Training,Rural youth aged 15–35,https://ddugky.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,India,Any,Any,Any,1000000,Job Placement Support,Job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,India,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,India,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC/ST entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,India,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+PM Employment Generation Programme,Central,TN,Any,Any,Diploma,800000,Loan Subsidy up to ₹25 lakh,Self-employment ventures,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PM Employment Generation Programme,Central,KA,Any,Any,Diploma,800000,Loan Subsidy up to ₹25 lakh,Self-employment ventures,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PM Employment Generation Programme,Central,KL,Any,Any,Diploma,800000,Loan Subsidy up to ₹25 lakh,Self-employment ventures,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PM Employment Generation Programme,Central,AP,Any,Any,Diploma,800000,Loan Subsidy up to ₹25 lakh,Self-employment ventures,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PM Employment Generation Programme,Central,TS,Any,Any,Diploma,800000,Loan Subsidy up to ₹25 lakh,Self-employment ventures,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+DDU-GKY,Central,TN,Any,Any,School,300000,Free Skill Training,Rural youth,https://ddugky.gov.in,Employment,18,45,Job Seeker
+DDU-GKY,Central,KA,Any,Any,School,300000,Free Skill Training,Rural youth,https://ddugky.gov.in,Employment,18,45,Job Seeker
+DDU-GKY,Central,KL,Any,Any,School,300000,Free Skill Training,Rural youth,https://ddugky.gov.in,Employment,18,45,Job Seeker
+DDU-GKY,Central,AP,Any,Any,School,300000,Free Skill Training,Rural youth,https://ddugky.gov.in,Employment,18,45,Job Seeker
+DDU-GKY,Central,TS,Any,Any,School,300000,Free Skill Training,Rural youth,https://ddugky.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,TN,Any,Any,Any,1000000,Job Placement Support,Registered job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,KA,Any,Any,Any,1000000,Job Placement Support,Registered job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,KL,Any,Any,Any,1000000,Job Placement Support,Registered job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,AP,Any,Any,Any,1000000,Job Placement Support,Registered job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+National Career Service,Central,TS,Any,Any,Any,1000000,Job Placement Support,Registered job seekers,https://www.ncs.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,TN,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,KA,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,KL,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,AP,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,TS,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TN,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KA,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KL,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,AP,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TS,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TN,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KA,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KL,Any,ST,UG,1000000,Loan ₹10 lakh–₹1 crore,ST entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,AP,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TS,Any,ST,UG,1000000,Loan ₹10 lakh–₹1 crore,ST entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,TN,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,KA,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,KL,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,AP,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,TS,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,TN,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,KA,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,KL,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,AP,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,TS,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,TN,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,KA,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,AP,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,TS,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+PM Vishwakarma,Central,TS,Any,Artisan,Any,800000,Toolkit Incentive ₹15000,Traditional artisans,https://pmvishwakarma.gov.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TN,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KA,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KL,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,AP,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TS,Female,Any,UG,1000000,Loan ₹10 lakh–₹1 crore,Women entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TN,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KA,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,KL,Any,ST,UG,1000000,Loan ₹10 lakh–₹1 crore,ST entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,AP,Any,SC,UG,1000000,Loan ₹10 lakh–₹1 crore,SC entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+Stand-Up India,Central,TS,Any,ST,UG,1000000,Loan ₹10 lakh–₹1 crore,ST entrepreneurs,https://www.standupmitra.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,TN,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,KA,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,KL,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,AP,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+PMEGP Manufacturing Unit,Central,TS,Any,Any,Diploma,800000,Subsidy up to ₹15 lakh,Small manufacturing business,https://www.kviconline.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,TN,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,KA,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,KL,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,AP,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Skill India Training Program,Central,TS,Any,Any,School,400000,Free Training + Certificate,Youth seeking employment,https://www.skillindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,TN,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,KA,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,AP,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Startup India Seed Fund,Central,TS,Any,Any,UG,1000000,Seed Fund Support,Innovative startups,https://www.startupindia.gov.in,Employment,18,45,Job Seeker
+Working Women Hostel Scheme,Central,TN,Female,Any,UG,800000,Hostel Accommodation,Working women,https://wcd.nic.in,Women Welfare,18,60,Women
+Working Women Hostel Scheme,Central,KA,Female,Any,UG,800000,Hostel Accommodation,Working women,https://wcd.nic.in,Women Welfare,18,60,Women
+Working Women Hostel Scheme,Central,KL,Female,Any,UG,800000,Hostel Accommodation,Working women,https://wcd.nic.in,Women Welfare,18,60,Women
+Working Women Hostel Scheme,Central,AP,Female,Any,UG,800000,Hostel Accommodation,Working women,https://wcd.nic.in,Women Welfare,18,60,Women
+Working Women Hostel Scheme,Central,TS,Female,Any,UG,800000,Hostel Accommodation,Working women,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila Shakti Kendra,Central,TN,Female,Any,Any,500000,Skill & Empowerment Support,Rural women,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila Shakti Kendra,Central,KA,Female,Any,Any,500000,Skill & Empowerment Support,Rural women,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila Shakti Kendra,Central,KL,Female,Any,Any,500000,Skill & Empowerment Support,Rural women,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila Shakti Kendra,Central,AP,Female,Any,Any,500000,Skill & Empowerment Support,Rural women,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila Shakti Kendra,Central,TS,Female,Any,Any,500000,Skill & Empowerment Support,Rural women,https://wcd.nic.in,Women Welfare,18,60,Women
+STEP Scheme,Central,TN,Female,Any,School,500000,Free Skill Training,Women skill development,https://wcd.nic.in,Women Welfare,18,60,Women
+STEP Scheme,Central,KA,Female,Any,School,500000,Free Skill Training,Women skill development,https://wcd.nic.in,Women Welfare,18,60,Women
+STEP Scheme,Central,KL,Female,Any,School,500000,Free Skill Training,Women skill development,https://wcd.nic.in,Women Welfare,18,60,Women
+STEP Scheme,Central,AP,Female,Any,School,500000,Free Skill Training,Women skill development,https://wcd.nic.in,Women Welfare,18,60,Women
+STEP Scheme,Central,TS,Female,Any,School,500000,Free Skill Training,Women skill development,https://wcd.nic.in,Women Welfare,18,60,Women
+Mahila E-Haat,Central,TN,Female,Any,Any,1000000,Marketing Platform,Women entrepreneurs,https://mahilaehaat-rmk.gov.in,Women Welfare,18,60,Women
+Mahila E-Haat,Central,KA,Female,Any,Any,1000000,Marketing Platform,Women entrepreneurs,https://mahilaehaat-rmk.gov.in,Women Welfare,18,60,Women
+Mahila E-Haat,Central,KL,Female,Any,Any,1000000,Marketing Platform,Women entrepreneurs,https://mahilaehaat-rmk.gov.in,Women Welfare,18,60,Women
+Mahila E-Haat,Central,AP,Female,Any,Any,1000000,Marketing Platform,Women entrepreneurs,https://mahilaehaat-rmk.gov.in,Women Welfare,18,60,Women
+Mahila E-Haat,Central,TS,Female,Any,Any,1000000,Marketing Platform,Women entrepreneurs,https://mahilaehaat-rmk.gov.in,Women Welfare,18,60,Women
+National Creche Scheme,Central,TN,Female,Any,Any,500000,Child Care Support,Working mothers,https://wcd.nic.in,Women Welfare,18,60,Women
+National Creche Scheme,Central,KA,Female,Any,Any,500000,Child Care Support,Working mothers,https://wcd.nic.in,Women Welfare,18,60,Women
+National Creche Scheme,Central,KL,Female,Any,Any,500000,Child Care Support,Working mothers,https://wcd.nic.in,Women Welfare,18,60,Women
+National Creche Scheme,Central,AP,Female,Any,Any,500000,Child Care Support,Working mothers,https://wcd.nic.in,Women Welfare,18,60,Women
+National Creche Scheme,Central,TS,Female,Any,Any,500000,Child Care Support,Working mothers,https://wcd.nic.in,Women Welfare,18,60,Women
+National Scholarship Scheme,Central,India,Any,General,Postgraduate,800000,"₹20,000 per year",Merit-based postgraduate students,https://scholarships.gov.in,Education,21,30,Student
+PG Indira Gandhi Scholarship,Central,India,Female,General,Postgraduate,800000,"₹36,200 per year",Single girl child pursuing PG studies,https://scholarships.gov.in,Education,21,30,Student
+AICTE PG Scholarship,Central,India,Any,General,Postgraduate,800000,"₹12,400 per month",Students admitted to AICTE approved PG programs,https://www.aicte-india.org,Education,21,35,Student
+UGC PG Merit Scholarship,Central,India,Any,General,Postgraduate,800000,"₹10,000 per month",Meritorious postgraduate students,https://www.ugc.gov.in,Education,21,30,Student
+National Fellowship for OBC Students,Central,India,Male,OBC,Postgraduate,800000,"₹31,000 per month",OBC students pursuing higher education and research,https://scholarships.gov.in,Education,21,35,Student
+National Fellowship for SC Students,Central,India,Male,SC,Postgraduate,800000,"₹31,000 per month",SC students pursuing higher education and research,https://scholarships.gov.in,Education,21,35,Student
+Prime Minister Scholarship Scheme,Central,India,Male,General,Undergraduate,800000,"₹3,000 per month",Students with excellent academic performance,https://scholarships.gov.in,Student Welfare,18,25,Student
+Central Sector Scholarship,Central,India,Male,General,Undergraduate,800000,"₹12,000 per year",Meritorious students from economically weaker families,https://scholarships.gov.in,Education,18,25,Student
+Merit Cum Means Scholarship,Central,India,Any,Minority,Postgraduate,250000,"₹20,000 per year",Minority students from low-income families,https://scholarships.gov.in,Education,21,30,Student
+Post Matric Scholarship,Central,India,Any,SC,Postgraduate,250000,"₹15,000 per year",SC students pursuing post-secondary education,https://scholarships.gov.in,Education,18,30,Student
